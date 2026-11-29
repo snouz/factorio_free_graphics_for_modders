@@ -1,4 +1,5 @@
 # A centralized catalog for factorio modders, to easily browse graphics from other mods with open/permissive license
+![thumbnail](https://assets-mod.factorio.com/assets/ab3c8fd51c0ac0f2be424c468f8091c36bc8bb99.png)
 
 - To contact me: snouz on Discord, or issue tab
 
