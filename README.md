@@ -1,5 +1,4 @@
 # A centralized catalog for factorio modders, to easily browse graphics from other mods with open/permissive license
-![thumbnail](https://assets-mod.factorio.com/assets/ab3c8fd51c0ac0f2be424c468f8091c36bc8bb99.png)
 
 - To contact me: snouz on Discord, or issue tab
 
@@ -600,11 +599,7 @@ Example of a good credit line (it's polite to do that even when the license does
 - [spidertron-unit-07](https://mods.factorio.com/mod/spidertron-unit-07) | MIT | 
 - [usnr](https://mods.factorio.com/mod/usnr) | GNU LGPLv3 | 
 - [virentis](https://mods.factorio.com/mod/virentis) | MIT | 
-- [industrial-flywheels](https://mods.factorio.com/mod/industrial-flywheels) | MIT | Michalycz
-
-
 - [Osmo's graphics](https://osmo.codeberg.page/factorio-graphics/entities.html) | CC BY | Osmo
-
 - [corrundum](https://mods.factorio.com/mod/) | MIT | 
 - [cubium](https://mods.factorio.com/mod/) | MIT | 
 - [lignumis-assets](https://mods.factorio.com/mod/) | GNU GPLv3 | 
@@ -708,6 +703,48 @@ Example of a good credit line (it's polite to do that even when the license does
 - [WePlayShockLance](https://mods.factorio.com/mod/) | Public Domain | 
 - [WePlayTaxiLocomotive](https://mods.factorio.com/mod/) | Public Domain | 
 - [WePlayTornadoGun](https://mods.factorio.com/mod/) | Public Domain | 
+
+mechanicist-factorio (Public Domain)
+tanks_for_bob_fork (GNU GPLv3)
+tech-priests-hd-01 (MIT)
+tech-priests-hd-02 (MIT)
+tech-priests-hd-03 (MIT)
+tech-priests-hd-04 (MIT)
+tech-priests-hd-05 (MIT)
+tech-priests-hd-06 (MIT)
+tech-priests-hd-07 (MIT)
+tech-priests-hd-08 (MIT)
+tech-priests-hd-09 (MIT)
+a-friend-indeed (MIT)
+caravans-and-barques (CC BY-NC)
+Chopbot (MIT)
+Communal_Comforts (MIT)
+Egyptorio (CC BY-NC)
+ElectrifiedMainline (MIT)
+exotic-space-industries-graphics-1 (GNU LGPLv3)
+exotic-space-industries-graphics-2 (GNU LGPLv3)
+exotic-space-industries-graphics-3 (GNU LGPLv3)
+factoribellum (MIT)
+factoribellum-asset-1 (MIT)
+factoribellum-asset-2 (MIT)
+factoribellum-asset-3 (MIT)
+factoribellum-asset-4 (MIT)
+logistic-cannon-transportation (MIT)
+MaglevNetWorK (Public Domain)
+portable-fuelled-power (Public Domain)
+proliferation (MIT)
+quality-recycler (GNU GPLv3)
+ship-hull-skins (MIT)
+simple-pole-lights (MIT)
+sky-freight (MIT)
+sky-freight-mining (MIT)
+sola_mod_boss_enemy (MIT)
+Space-Age-Railway-Expansion-Rail-Layer (MIT)
+super-factory (MIT)
+Sweepbot (MIT)
+WePlayCryoBeam (Public Domain)
+zone-marker-combinator (MIT)
+
 
 # Personal tips
 
