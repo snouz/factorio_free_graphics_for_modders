@@ -1,4 +1,5 @@
 # A centralized catalog for factorio modders, to easily browse graphics from other mods with open/permissive license
+![thumbnail](https://assets-mod.factorio.com/assets/ab3c8fd51c0ac0f2be424c468f8091c36bc8bb99.png)
 
 - To contact me: snouz on Discord, or issue tab
 
@@ -704,47 +705,104 @@ Example of a good credit line (it's polite to do that even when the license does
 - [WePlayTaxiLocomotive](https://mods.factorio.com/mod/) | Public Domain | 
 - [WePlayTornadoGun](https://mods.factorio.com/mod/) | Public Domain | 
 
-mechanicist-factorio (Public Domain)
-tanks_for_bob_fork (GNU GPLv3)
-tech-priests-hd-01 (MIT)
-tech-priests-hd-02 (MIT)
-tech-priests-hd-03 (MIT)
-tech-priests-hd-04 (MIT)
-tech-priests-hd-05 (MIT)
-tech-priests-hd-06 (MIT)
-tech-priests-hd-07 (MIT)
-tech-priests-hd-08 (MIT)
-tech-priests-hd-09 (MIT)
-a-friend-indeed (MIT)
-caravans-and-barques (CC BY-NC)
-Chopbot (MIT)
-Communal_Comforts (MIT)
-Egyptorio (CC BY-NC)
-ElectrifiedMainline (MIT)
-exotic-space-industries-graphics-1 (GNU LGPLv3)
-exotic-space-industries-graphics-2 (GNU LGPLv3)
-exotic-space-industries-graphics-3 (GNU LGPLv3)
-factoribellum (MIT)
-factoribellum-asset-1 (MIT)
-factoribellum-asset-2 (MIT)
-factoribellum-asset-3 (MIT)
-factoribellum-asset-4 (MIT)
-logistic-cannon-transportation (MIT)
-MaglevNetWorK (Public Domain)
-portable-fuelled-power (Public Domain)
-proliferation (MIT)
-quality-recycler (GNU GPLv3)
-ship-hull-skins (MIT)
-simple-pole-lights (MIT)
-sky-freight (MIT)
-sky-freight-mining (MIT)
-sola_mod_boss_enemy (MIT)
-Space-Age-Railway-Expansion-Rail-Layer (MIT)
-super-factory (MIT)
-Sweepbot (MIT)
-WePlayCryoBeam (Public Domain)
-zone-marker-combinator (MIT)
+[mechanicist-factorio](https://mods.factorio.com/mod/) | Public Domain | 
+[tanks_for_bob_fork](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[tech-priests-hd-01](https://mods.factorio.com/mod/) | MIT | 
+[tech-priests-hd-02](https://mods.factorio.com/mod/) | MIT | 
+[tech-priests-hd-03](https://mods.factorio.com/mod/) | MIT | 
+[tech-priests-hd-04](https://mods.factorio.com/mod/) | MIT | 
+[tech-priests-hd-05](https://mods.factorio.com/mod/) | MIT | 
+[tech-priests-hd-06](https://mods.factorio.com/mod/) | MIT | 
+[tech-priests-hd-07](https://mods.factorio.com/mod/) | MIT | 
+[tech-priests-hd-08](https://mods.factorio.com/mod/) | MIT | 
+[tech-priests-hd-09](https://mods.factorio.com/mod/) | MIT | 
+[a-friend-indeed](https://mods.factorio.com/mod/) | MIT | 
+[caravans-and-barques](https://mods.factorio.com/mod/) | CC BY-NC | 
+[Chopbot](https://mods.factorio.com/mod/) | MIT | 
+[Communal_Comforts](https://mods.factorio.com/mod/) | MIT | 
+[Egyptorio](https://mods.factorio.com/mod/) | CC BY-NC | 
+[ElectrifiedMainline](https://mods.factorio.com/mod/) | MIT | 
+[exotic-space-industries-graphics-1](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
+[exotic-space-industries-graphics-2](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
+[exotic-space-industries-graphics-3](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
+[factoribellum](https://mods.factorio.com/mod/) | MIT | 
+[factoribellum-asset-1](https://mods.factorio.com/mod/) | MIT | 
+[factoribellum-asset-2](https://mods.factorio.com/mod/) | MIT | 
+[factoribellum-asset-3](https://mods.factorio.com/mod/) | MIT | 
+[factoribellum-asset-4](https://mods.factorio.com/mod/) | MIT | 
+[logistic-cannon-transportation](https://mods.factorio.com/mod/) | MIT | 
+[MaglevNetWorK](https://mods.factorio.com/mod/) | Public Domain | 
+[portable-fuelled-power](https://mods.factorio.com/mod/) | Public Domain | 
+[proliferation](https://mods.factorio.com/mod/) | MIT | 
+[quality-recycler](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[ship-hull-skins](https://mods.factorio.com/mod/) | MIT | 
+[simple-pole-lights](https://mods.factorio.com/mod/) | MIT | 
+[sky-freight](https://mods.factorio.com/mod/) | MIT | 
+[sky-freight-mining](https://mods.factorio.com/mod/) | MIT | 
+[sola_mod_boss_enemy](https://mods.factorio.com/mod/) | MIT | 
+[Space-Age-Railway-Expansion-Rail-Layer](https://mods.factorio.com/mod/) | MIT | 
+[super-factory](https://mods.factorio.com/mod/) | MIT | 
+[Sweepbot](https://mods.factorio.com/mod/) | MIT | 
+[WePlayCryoBeam](https://mods.factorio.com/mod/) | Public Domain | 
+[zone-marker-combinator](https://mods.factorio.com/mod/) | MIT | 
 
+[Additional-Turret](https://mods.factorio.com/mod/) | Public Domain | 
+[Aircraft-space-age](https://mods.factorio.com/mod/) | MIT | 
+[Arachnids](https://mods.factorio.com/mod/) | MIT | 
+[Armored-train](https://mods.factorio.com/mod/) | MIT | 
+[ArmouredBiters](https://mods.factorio.com/mod/) | CC BY-NC | 
+[DodgeChallenger_by_Pankeko](https://mods.factorio.com/mod/) | MIT | 
+[DrCar](https://mods.factorio.com/mod/) | Public Domain | 
+[early-construction-bots](https://mods.factorio.com/mod/) | MIT | 
+[elron](https://mods.factorio.com/mod/) | MIT | 
+[energy-shield-dome](https://mods.factorio.com/mod/) | MIT | 
+[engineer-tf2](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
+[gimprovements](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[halo-scarab](https://mods.factorio.com/mod/) | MIT | 
+[HelicopterRevival](https://mods.factorio.com/mod/) | MIT | 
+[hl-Rocket-turret](https://mods.factorio.com/mod/) | MIT | 
+[industrial-flywheels](https://mods.factorio.com/mod/) | MIT | 
+[KingJo](https://mods.factorio.com/mod/) | CC BY-NC-SA | 
+[km_a10](https://mods.factorio.com/mod/) | MIT | 
+[Krastorio2Assets](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
+[lex-aircraft](https://mods.factorio.com/mod/) | MIT | 
+[Lightcycle](https://mods.factorio.com/mod/) | MIT | 
+[longhaul_trains](https://mods.factorio.com/mod/) | MIT | 
+[Long_Range_Delivery_Drones](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
+[matter-replication](https://mods.factorio.com/mod/) | MIT | 
+[Mechanicus](https://mods.factorio.com/mod/) | MIT | 
+[military-wagons](https://mods.factorio.com/mod/) | MIT | 
+[Mini_Trains](https://mods.factorio.com/mod/) | MIT | 
+[modern-pallets](https://mods.factorio.com/mod/) | MIT | 
+[modular-ifv](https://mods.factorio.com/mod/) | MIT | 
+[Nanobots](https://mods.factorio.com/mod/) | MIT | 
+[NPUtils](https://mods.factorio.com/mod/) | MIT | 
+[NPUtilsX](https://mods.factorio.com/mod/) | MIT | 
+[peterwolf](https://mods.factorio.com/mod/) | Apache | 
+[Plopc](https://mods.factorio.com/mod/) | MIT | 
+[PredictabowlTurrets](https://mods.factorio.com/mod/) | Public Domain | 
+[pylights](https://mods.factorio.com/mod/) | MIT | 
+[republic-at-war](https://mods.factorio.com/mod/) | MIT | 
+[republic-at-war-asset-1](https://mods.factorio.com/mod/) | MIT | 
+[republic-at-war-asset-2](https://mods.factorio.com/mod/) | MIT | 
+[republic-at-war-asset-3](https://mods.factorio.com/mod/) | MIT | 
+[republic-at-war-asset-4](https://mods.factorio.com/mod/) | MIT | 
+[robotarmy](https://mods.factorio.com/mod/) | MIT | 
+[se-space-trains](https://mods.factorio.com/mod/) | MIT | 
+[space-battles](https://mods.factorio.com/mod/) | MIT | 
+[space-battles-graphics](https://mods.factorio.com/mod/) | MIT | 
+[space-trains](https://mods.factorio.com/mod/) | Public Domain | 
+[Space_trains](https://mods.factorio.com/mod/) | MIT | 
+[StoneToOre](https://mods.factorio.com/mod/) | Mozilla | 
+[Tenebris_plants_retexture](https://mods.factorio.com/mod/) | MIT | 
+[TeslaTank](https://mods.factorio.com/mod/) | MIT | 
+[Transport_Drones](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
+[turret-library](https://mods.factorio.com/mod/) | MIT | 
+[VehicleWagon2](https://mods.factorio.com/mod/) | MIT | 
+[WipMod_HeavyTank](https://mods.factorio.com/mod/) | MIT | 
+[yi_engines](https://mods.factorio.com/mod/) | CC BY-NC-SA | 
+[yi_pfw](https://mods.factorio.com/mod/) | CC BY-NC-SA | 
+[Yuoki](https://mods.factorio.com/mod/) | CC BY-NC-SA | 
 
 # Personal tips
 
