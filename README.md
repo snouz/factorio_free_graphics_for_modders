@@ -862,7 +862,29 @@ subterranio-vulcanus (MIT)
 Tatra (MIT)
 turret-wagon (MIT)
 uluma-satellite (MIT)
-vulcanus-seismometer_0.1.0
+vulcanus-seismometer (MIT)
+
+ballistic-missile-program (PolyForm Noncommercial)
+ballistic-missile-program-fx (PolyForm Noncommercial)
+belt-balancer-redux (MIT)
+BioTech_Reborn (MIT)
+bte-spacelab (MIT)
+bte-stargate (MIT)
+bte-warp-drive (MIT)
+cn_railway (MIT)
+jatz-distribution (GNU LGPL3)
+monster-detector (MIT)
+NARMod (MIT)
+nomad-hive (MIT)
+RExtended2 (MIT)
+super-item-pack (MIT)
+SupremeWarfare (MIT)
+Turret_Shields (MIT)
+vehicle-wagon-graphics (MIT)
+hired-guns (MIT)
+canus (MIT)
+
+
 
 # Personal tips
 
