@@ -1,6 +1,8 @@
 # A centralized catalog for factorio modders, to easily browse graphics from other mods with open/permissive license
 ![thumbnail](https://assets-mod.factorio.com/assets/ab3c8fd51c0ac0f2be424c468f8091c36bc8bb99.png)
 
+[SECOND REPOSITORY](https://github.com/snouz/snouz-factorio_free_graphics_for_modders_BONUS)
+
 - To contact me: snouz on Discord, or issue tab
 
 - **If you wish that I remove your work from this repo, I'll gradly respect that wish**, regardless of the license chosen in the mod portal.
