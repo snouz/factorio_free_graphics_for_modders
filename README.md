@@ -603,68 +603,68 @@ Example of a good credit line (it's polite to do that even when the license does
 - [usnr](https://mods.factorio.com/mod/usnr) | GNU LGPLv3 | 
 - [virentis](https://mods.factorio.com/mod/virentis) | MIT | 
 - [Osmo's graphics](https://osmo.codeberg.page/factorio-graphics/entities.html) | CC BY | Osmo
-- [corrundum](https://mods.factorio.com/mod/) | MIT | 
-- [cubium](https://mods.factorio.com/mod/) | MIT | 
-- [lignumis-assets](https://mods.factorio.com/mod/) | GNU GPLv3 | 
-- [maraxsis](https://mods.factorio.com/mod/) | MIT | 
-- [Moshine-assets](https://mods.factorio.com/mod/) | MIT | 
-- [muluna-graphics](https://mods.factorio.com/mod/) | MIT | 
-- [panglia_planet_assets](https://mods.factorio.com/mod/) | MIT | 
-- [Paracelsin-Graphics](https://mods.factorio.com/mod/) | MIT | 
-- [planetaris-arig](https://mods.factorio.com/mod/) | GNU GPLv3 | 
-- [planetaris-hyarion](https://mods.factorio.com/mod/) | GNU GPLv3 | 
-- [planetaris-tellus](https://mods.factorio.com/mod/) | MIT | 
-- [Pyroclast](https://mods.factorio.com/mod/) | MIT | 
-- [secretas](https://mods.factorio.com/mod/) | MIT | 
-- [tenebris-prime](https://mods.factorio.com/mod/) | MIT | 
-- [yi_railway](https://mods.factorio.com/mod/) | CC BY-NC-SA | 
-- [z_yira_american](https://mods.factorio.com/mod/) | CC BY-NC-SA | 
-- [z_yira_UP](https://mods.factorio.com/mod/) | CC BY-NC-SA | 
-- [z_yira_yuokirails](https://mods.factorio.com/mod/) | CC BY-NC-SA | 
-- [apia](https://mods.factorio.com/mod/) | MIT | 
-- [aquilite-little-heater](https://mods.factorio.com/mod/) | MIT | 
-- [assets-eneas](https://mods.factorio.com/mod/) | MIT | 
-- [autonomous-expeditions](https://mods.factorio.com/mod/) | MIT | 
-- [big-wooden-pole2](https://mods.factorio.com/mod/) | GNU GPLv3 | 
-- [birdengineer](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
-- [carna](https://mods.factorio.com/mod/) | GNU GPLv3 | 
-- [cbs-electric-steel-furnace](https://mods.factorio.com/mod/) | MIT | 
-- [container-cargo-ship](https://mods.factorio.com/mod/) | Apache | 
-- [crossbow-120mm-mortar](https://mods.factorio.com/mod/) | MIT | 
-- [directional-sniper-turret](https://mods.factorio.com/mod/) | MIT | 
-- [faccompress](https://mods.factorio.com/mod/) | MIT | 
-- [factorioplus](https://mods.factorio.com/mod/) | GNU GPLv3 | 
-- [factorioplus-assets-turrets](https://mods.factorio.com/mod/) | GNU GPLv3 | 
-- [factorioplus-assets-vehicles](https://mods.factorio.com/mod/) | GNU GPLv3 | 
-- [flamethrower-turret-wagon](https://mods.factorio.com/mod/) | MIT | 
-- [Fulgora_Replicators](https://mods.factorio.com/mod/) | MIT | 
-- [gear-girl-hr](https://mods.factorio.com/mod/) | CC BY-NC-SA | 
-- [gradus](https://mods.factorio.com/mod/) | MIT | 
-- [Haystack](https://mods.factorio.com/mod/) | MIT | 
-- [house-fire-overhaul-mod](https://mods.factorio.com/mod/) | Public Domain | 
-- [jatz-distribution](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
-- [koboldengineer](https://mods.factorio.com/mod/) | MIT | 
-- [laser-fence](https://mods.factorio.com/mod/) | MIT | 
-- [manifold](https://mods.factorio.com/mod/) | MIT | 
-- [mimi-crystal-mining](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
-- [mimi-graphics](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
-- [minigun-turret-HD-graphics](https://mods.factorio.com/mod/) | GNU GPLv3 | 
-- [moon-eneas](https://mods.factorio.com/mod/) | GNU GPLv3 | 
-- [more-artillery](https://mods.factorio.com/mod/) | MIT | 
-- [nulla](https://mods.factorio.com/mod/) | MIT | 
-- [orbital-cannon](https://mods.factorio.com/mod/) | MIT | 
-- [periodic-madness](https://mods.factorio.com/mod/) | MIT | 
-- [planet-ferrum](https://mods.factorio.com/mod/) | GNU GPLv3 | 
-- [PlanetAthos](https://mods.factorio.com/mod/) | MIT | 
-- [rabbasca-underground](https://mods.factorio.com/mod/) | MIT | 
-- [skewer_planet_vesta](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
-- [spidertron-unit-07](https://mods.factorio.com/mod/) | MIT | 
-- [usnr](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
-- [virentis](https://mods.factorio.com/mod/) | MIT | 
-- [advanced-assembling-machine-improved](https://mods.factorio.com/mod/) | Public Domain | 
-- [amh-ske-starfactory](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
-- [australian-wildlife](https://mods.factorio.com/mod/) | CC BY-NC | 
-- [boymoder](https://mods.factorio.com/mod/) | MIT | 
+- [corrundum](https://mods.factorio.com/mod/corrundum) | MIT | 
+- [cubium](https://mods.factorio.com/mod/cubium) | MIT | 
+- [lignumis-assets](https://mods.factorio.com/mod/lignumis-assets) | GNU GPLv3 | 
+- [maraxsis](https://mods.factorio.com/mod/maraxsis) | MIT | 
+- [Moshine-assets](https://mods.factorio.com/mod/Moshine-assets) | MIT | 
+- [muluna-graphics](https://mods.factorio.com/mod/muluna-graphics) | MIT | 
+- [panglia_planet_assets](https://mods.factorio.com/mod/panglia_planet_assets) | MIT | 
+- [Paracelsin-Graphics](https://mods.factorio.com/mod/Paracelsin-Graphics) | MIT | 
+- [planetaris-arig](https://mods.factorio.com/mod/planetaris-arig) | GNU GPLv3 | 
+- [planetaris-hyarion](https://mods.factorio.com/mod/planetaris-hyarion) | GNU GPLv3 | 
+- [planetaris-tellus](https://mods.factorio.com/mod/planetaris-tellus) | MIT | 
+- [Pyroclast](https://mods.factorio.com/mod/Pyroclast) | MIT | 
+- [secretas](https://mods.factorio.com/mod/secretas) | MIT | 
+- [tenebris-prime](https://mods.factorio.com/mod/tenebris-prime) | MIT | 
+- [yi_railway](https://mods.factorio.com/mod/yi_railway) | CC BY-NC-SA | 
+- [z_yira_american](https://mods.factorio.com/mod/z_yira_american) | CC BY-NC-SA | 
+- [z_yira_UP](https://mods.factorio.com/mod/z_yira_UP) | CC BY-NC-SA | 
+- [z_yira_yuokirails](https://mods.factorio.com/mod/z_yira_yuokirails) | CC BY-NC-SA | 
+- [apia](https://mods.factorio.com/mod/apia) | MIT | 
+- [aquilite-little-heater](https://mods.factorio.com/mod/aquilite-little-heater) | MIT | 
+- [assets-eneas](https://mods.factorio.com/mod/assets-eneas) | MIT | 
+- [autonomous-expeditions](https://mods.factorio.com/mod/autonomous-expeditions) | MIT | 
+- [big-wooden-pole2](https://mods.factorio.com/mod/big-wooden-pole2) | GNU GPLv3 | 
+- [birdengineer](https://mods.factorio.com/mod/birdengineer) | GNU LGPLv3 | 
+- [carna](https://mods.factorio.com/mod/carna) | GNU GPLv3 | 
+- [cbs-electric-steel-furnace](https://mods.factorio.com/mod/cbs-electric-steel-furnace) | MIT | 
+- [container-cargo-ship](https://mods.factorio.com/mod/container-cargo-ship) | Apache | 
+- [crossbow-120mm-mortar](https://mods.factorio.com/mod/crossbow-120mm-mortar) | MIT | 
+- [directional-sniper-turret](https://mods.factorio.com/mod/directional-sniper-turret) | MIT | 
+- [faccompress](https://mods.factorio.com/mod/faccompress) | MIT | 
+- [factorioplus](https://mods.factorio.com/mod/factorioplus) | GNU GPLv3 | 
+- [factorioplus-assets-turrets](https://mods.factorio.com/mod/factorioplus-assets-turrets) | GNU GPLv3 | 
+- [factorioplus-assets-vehicles](https://mods.factorio.com/mod/factorioplus-assets-vehicles) | GNU GPLv3 | 
+- [flamethrower-turret-wagon](https://mods.factorio.com/mod/flamethrower-turret-wagon) | MIT | 
+- [Fulgora_Replicators](https://mods.factorio.com/mod/Fulgora_Replicators) | MIT | 
+- [gear-girl-hr](https://mods.factorio.com/mod/gear-girl-hr) | CC BY-NC-SA | 
+- [gradus](https://mods.factorio.com/mod/gradus) | MIT | 
+- [Haystack](https://mods.factorio.com/mod/Haystack) | MIT | 
+- [house-fire-overhaul-mod](https://mods.factorio.com/mod/house-fire-overhaul-mod) | Public Domain | 
+- [jatz-distribution](https://mods.factorio.com/mod/jatz-distribution) | GNU LGPLv3 | 
+- [koboldengineer](https://mods.factorio.com/mod/koboldengineer) | MIT | 
+- [laser-fence](https://mods.factorio.com/mod/laser-fence) | MIT | 
+- [manifold](https://mods.factorio.com/mod/manifold) | MIT | 
+- [mimi-crystal-mining](https://mods.factorio.com/mod/mimi-crystal-mining) | GNU LGPLv3 | 
+- [mimi-graphics](https://mods.factorio.com/mod/mimi-graphics) | GNU LGPLv3 | 
+- [minigun-turret-HD-graphics](https://mods.factorio.com/mod/minigun-turret-HD-graphics) | GNU GPLv3 | 
+- [moon-eneas](https://mods.factorio.com/mod/moon-eneas) | GNU GPLv3 | 
+- [more-artillery](https://mods.factorio.com/mod/more-artillery) | MIT | 
+- [nulla](https://mods.factorio.com/mod/nulla) | MIT | 
+- [orbital-cannon](https://mods.factorio.com/mod/orbital-cannon) | MIT | 
+- [periodic-madness](https://mods.factorio.com/mod/periodic-madness) | MIT | 
+- [planet-ferrum](https://mods.factorio.com/mod/planet-ferrum) | GNU GPLv3 | 
+- [PlanetAthos](https://mods.factorio.com/mod/PlanetAthos) | MIT | 
+- [rabbasca-underground](https://mods.factorio.com/mod/rabbasca-underground) | MIT | 
+- [skewer_planet_vesta](https://mods.factorio.com/mod/skewer_planet_vesta) | GNU LGPLv3 | 
+- [spidertron-unit-07](https://mods.factorio.com/mod/spidertron-unit-07) | MIT | 
+- [usnr](https://mods.factorio.com/mod/usnr) | GNU LGPLv3 | 
+- [virentis](https://mods.factorio.com/mod/virentis) | MIT | 
+- [advanced-assembling-machine-improved](https://mods.factorio.com/mod/advanced-assembling-machine-improved) | Public Domain | 
+- [amh-ske-starfactory](https://mods.factorio.com/mod/amh-ske-starfactory) | GNU LGPLv3 | 
+- [australian-wildlife](https://mods.factorio.com/mod/australian-wildlife) | CC BY-NC | 
+- [boymoder](https://mods.factorio.com/mod/boymoder) | MIT | 
 - [cable-logistics](https://mods.factorio.com/mod/) | MIT | 
 - [canal-belts](https://mods.factorio.com/mod/) | CC BY-NC | 
 - [cargo-drone](https://mods.factorio.com/mod/) | MIT | 
@@ -780,7 +780,7 @@ Example of a good credit line (it's polite to do that even when the license does
 [Nanobots](https://mods.factorio.com/mod/) | MIT | 
 [NPUtils](https://mods.factorio.com/mod/) | MIT | 
 [NPUtilsX](https://mods.factorio.com/mod/) | MIT | 
-[peterwolf](https://mods.factorio.com/mod/) | Apache | 
+[peterwolf.pl](https://mods.factorio.com/user/peterwolf.pl) | Apache | 
 [Plopc](https://mods.factorio.com/mod/) | MIT | 
 [PredictabowlTurrets](https://mods.factorio.com/mod/) | Public Domain | 
 [pylights](https://mods.factorio.com/mod/) | MIT | 
@@ -806,87 +806,246 @@ Example of a good credit line (it's polite to do that even when the license does
 [yi_pfw](https://mods.factorio.com/mod/) | CC BY-NC-SA | 
 [Yuoki](https://mods.factorio.com/mod/) | CC BY-NC-SA | 
 
-248k_0_9_5 (GNU GPLv3)
-Advanced_Nuclear_Processing (MIT)
-Artillery (MIT)
-basic-chemistry (MIT)
-BigDrills (MIT)
-bte-spacelab (MIT)
-cardboard-boxes (GNU GPLv3)
-circuit-box (MIT)
-circuit-wire-poles (MIT)
-complex-chemistry (MIT)
-dr-br-24 (MIT)
-early-bicycle (MIT)
-Egyptorio_0_2_4 (CC BY-NC)
-empirical-science (MIT)
-enriching-industry (MIT)
-f22Raptor (CC BY-NC-SA)
-factorio-osc-events (MIT)
-forgeworld (MIT)
-frontier-td (MIT)
-GoldRush (MIT)
-gourd-guard (GNU LGPLv3)
-h3-equipment (Public Domain)
-helios-plasma-effects (GNU GPLv3)
-heph-assets (MIT)
-Hephaestus (MIT)
-hive-mind (GNU GPLv3)
-hyper-thruster (MIT)
-landing-party (MIT)
-landing-party-graphics (MIT)
-logistic-reactors-2-fixed (MIT)
-mammoth (MIT)
-metallic-hydrogen (MIT)
-modular-nuclear-reactor (GNU GPLv3)
-moscow-metro (MIT)
-mystic-technology (Mozilla)
-nauvis-command (MIT)
-nauvis-command-graphics (MIT)
-nauvis-command-graphics-infantry (MIT)
-nauvis-command-graphics-vehicles (MIT)
-pongo-sous-sol (MIT)
-Progressive_Locomotives (MIT)
-radar-balloon (GNU GPLv3)
-Realistic_Electric_Trains_Continued_2SE (MIT)
-repair-ward (MIT)
-Roviska (MIT)
-s-class (CC BY)
-solargliese (GNU GPLv3)
-Steam-Locomotive (GNU GPLv3)
-steamtrainreupload (Public Domain)
-subterranio (MIT)
-subterranio-base (MIT)
-subterranio-fulgora (MIT)
-subterranio-gleba (MIT)
-subterranio-nauvis (MIT)
-subterranio-vulcanus (MIT)
-Tatra (MIT)
-turret-wagon (MIT)
-uluma-satellite (MIT)
-vulcanus-seismometer (MIT)
-
-ballistic-missile-program (PolyForm Noncommercial)
-ballistic-missile-program-fx (PolyForm Noncommercial)
-belt-balancer-redux (MIT)
-BioTech_Reborn (MIT)
-bte-spacelab (MIT)
-bte-stargate (MIT)
-bte-warp-drive (MIT)
-cn_railway (MIT)
-jatz-distribution (GNU LGPL3)
-monster-detector (MIT)
-NARMod (MIT)
-nomad-hive (MIT)
-RExtended2 (MIT)
-super-item-pack (MIT)
-SupremeWarfare (MIT)
-Turret_Shields (MIT)
-vehicle-wagon-graphics (MIT)
-hired-guns (MIT)
-canus (MIT)
-
-
+248k_0_9_5](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[Advanced_Nuclear_Processing](https://mods.factorio.com/mod/) | MIT | 
+[Artillery](https://mods.factorio.com/mod/) | MIT | 
+[basic-chemistry](https://mods.factorio.com/mod/) | MIT | 
+[BigDrills](https://mods.factorio.com/mod/) | MIT | 
+[bte-spacelab](https://mods.factorio.com/mod/) | MIT | 
+[cardboard-boxes](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[circuit-box](https://mods.factorio.com/mod/) | MIT | 
+[circuit-wire-poles](https://mods.factorio.com/mod/) | MIT | 
+[complex-chemistry](https://mods.factorio.com/mod/) | MIT | 
+[dr-br-24](https://mods.factorio.com/mod/) | MIT | 
+[early-bicycle](https://mods.factorio.com/mod/) | MIT | 
+[Egyptorio_0_2_4](https://mods.factorio.com/mod/) | CC BY-NC | 
+[empirical-science](https://mods.factorio.com/mod/) | MIT | 
+[enriching-industry](https://mods.factorio.com/mod/) | MIT | 
+[f22Raptor](https://mods.factorio.com/mod/) | CC BY-NC-SA | 
+[factorio-osc-events](https://mods.factorio.com/mod/) | MIT | 
+[forgeworld](https://mods.factorio.com/mod/) | MIT | 
+[frontier-td](https://mods.factorio.com/mod/) | MIT | 
+[GoldRush](https://mods.factorio.com/mod/) | MIT | 
+[gourd-guard](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
+[h3-equipment](https://mods.factorio.com/mod/) | Public Domain | 
+[helios-plasma-effects](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[heph-assets](https://mods.factorio.com/mod/) | MIT | 
+[Hephaestus](https://mods.factorio.com/mod/) | MIT | 
+[hive-mind](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[hyper-thruster](https://mods.factorio.com/mod/) | MIT | 
+[landing-party](https://mods.factorio.com/mod/) | MIT | 
+[landing-party-graphics](https://mods.factorio.com/mod/) | MIT | 
+[logistic-reactors-2-fixed](https://mods.factorio.com/mod/) | MIT | 
+[mammoth](https://mods.factorio.com/mod/) | MIT | 
+[metallic-hydrogen](https://mods.factorio.com/mod/) | MIT | 
+[modular-nuclear-reactor](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[moscow-metro](https://mods.factorio.com/mod/) | MIT | 
+[mystic-technology](https://mods.factorio.com/mod/) | Mozilla | 
+[nauvis-command](https://mods.factorio.com/mod/) | MIT | 
+[nauvis-command-graphics](https://mods.factorio.com/mod/) | MIT | 
+[nauvis-command-graphics-infantry](https://mods.factorio.com/mod/) | MIT | 
+[nauvis-command-graphics-vehicles](https://mods.factorio.com/mod/) | MIT | 
+[pongo-sous-sol](https://mods.factorio.com/mod/) | MIT | 
+[Progressive_Locomotives](https://mods.factorio.com/mod/) | MIT | 
+[radar-balloon](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[Realistic_Electric_Trains_Continued_2SE](https://mods.factorio.com/mod/) | MIT | 
+[repair-ward](https://mods.factorio.com/mod/) | MIT | 
+[Roviska](https://mods.factorio.com/mod/) | MIT | 
+[s-class](https://mods.factorio.com/mod/) | CC BY | 
+[solargliese](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[Steam-Locomotive](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[steamtrainreupload](https://mods.factorio.com/mod/) | Public Domain | 
+[subterranio](https://mods.factorio.com/mod/) | MIT | 
+[subterranio-base](https://mods.factorio.com/mod/) | MIT | 
+[subterranio-fulgora](https://mods.factorio.com/mod/) | MIT | 
+[subterranio-gleba](https://mods.factorio.com/mod/) | MIT | 
+[subterranio-nauvis](https://mods.factorio.com/mod/) | MIT | 
+[subterranio-vulcanus](https://mods.factorio.com/mod/) | MIT | 
+[Tatra](https://mods.factorio.com/mod/) | MIT | 
+[turret-wagon](https://mods.factorio.com/mod/) | MIT | 
+[uluma-satellite](https://mods.factorio.com/mod/) | MIT | 
+[vulcanus-seismometer](https://mods.factorio.com/mod/) | MIT | 
+[ballistic-missile-program](https://mods.factorio.com/mod/) | PolyForm Noncommercial | 
+[ballistic-missile-program-fx](https://mods.factorio.com/mod/) | PolyForm Noncommercial | 
+[belt-balancer-redux](https://mods.factorio.com/mod/) | MIT | 
+[BioTech_Reborn](https://mods.factorio.com/mod/) | MIT | 
+[bte-spacelab](https://mods.factorio.com/mod/) | MIT | 
+[bte-stargate](https://mods.factorio.com/mod/) | MIT | 
+[bte-warp-drive](https://mods.factorio.com/mod/) | MIT | 
+[cn_railway](https://mods.factorio.com/mod/) | MIT | 
+[jatz-distribution](https://mods.factorio.com/mod/) | GNU LGPL3 | 
+[monster-detector](https://mods.factorio.com/mod/) | MIT | 
+[NARMod](https://mods.factorio.com/mod/) | MIT | 
+[nomad-hive](https://mods.factorio.com/mod/) | MIT | 
+[RExtended2](https://mods.factorio.com/mod/) | MIT | 
+[super-item-pack](https://mods.factorio.com/mod/) | MIT | 
+[SupremeWarfare](https://mods.factorio.com/mod/) | MIT | 
+[Turret_Shields](https://mods.factorio.com/mod/) | MIT | 
+[vehicle-wagon-graphics](https://mods.factorio.com/mod/) | MIT | 
+[hired-guns](https://mods.factorio.com/mod/) | MIT | 
+[canus](https://mods.factorio.com/mod/) | MIT | 
+[bulk-wagons](https://mods.factorio.com/mod/) | MIT | 
+[cargo-spacecraft](https://mods.factorio.com/mod/) | MIT | 
+[catmod](https://mods.factorio.com/mod/) | MIT | 
+[ChooChoo](https://mods.factorio.com/mod/) | MIT | 
+[clusterio](https://mods.factorio.com/mod/) | MIT | 
+[crate_of_bullets](https://mods.factorio.com/mod/) | MIT | 
+[delorean](https://mods.factorio.com/mod/) | MIT | 
+[directional-sniper-turret](https://mods.factorio.com/mod/) | MIT | 
+[drohnbase](https://mods.factorio.com/mod/) | MIT | 
+[factorioplus](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[faustian-fabricator](https://mods.factorio.com/mod/) | MIT | 
+[guerra_turbo](https://mods.factorio.com/mod/) | MIT | 
+[hydro-void](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[interplanetary-logistics-network](https://mods.factorio.com/mod/) | MIT | 
+[KS_Power](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[KS_Power_0_4](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[LavaBlock-graphics](https://mods.factorio.com/mod/) | MIT | 
+[legendary-contracts](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[macroprocessor](https://mods.factorio.com/mod/) | MIT | 
+[magicschoolbus](https://mods.factorio.com/mod/) | MIT | 
+[power-logistics](https://mods.factorio.com/mod/) | MIT | 
+[Pyroclast](https://mods.factorio.com/mod/) | MIT | 
+[quality-vaults](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[TrainContainer](https://mods.factorio.com/mod/) | MIT | 
+[Transport_Drones](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
+[uaz-patriot](https://mods.factorio.com/mod/) | MIT | 
+[uluma-satellite](https://mods.factorio.com/mod/) | MIT | 
+[usnr](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
+[zero-shift](https://mods.factorio.com/mod/) | MIT | 
+[zero-shift-atlas](https://mods.factorio.com/mod/) | MIT | 
+[zero-shift-crew](https://mods.factorio.com/mod/) | MIT | 
+[zero-shift-rail](https://mods.factorio.com/mod/) | MIT | 
+[zero-shift-score](https://mods.factorio.com/mod/) | MIT | 
+[zero-shift-works](https://mods.factorio.com/mod/) | MIT | 
+[ballistic-missile-program](https://mods.factorio.com/mod/) | PolyForm Noncommercial | 
+[ballistic-missile-program-fx](https://mods.factorio.com/mod/) | PolyForm Noncommercial | 
+[belt-balancer-redux](https://mods.factorio.com/mod/) | MIT | 
+[BioTech_Reborn](https://mods.factorio.com/mod/) | MIT | 
+[bte-spacelab](https://mods.factorio.com/mod/) | MIT | 
+[bte-stargate](https://mods.factorio.com/mod/) | MIT | 
+[bte-warp-drive](https://mods.factorio.com/mod/) | MIT | 
+[canus](https://mods.factorio.com/mod/) | MIT | 
+[cn_railway](https://mods.factorio.com/mod/) | MIT | 
+[hired-guns](https://mods.factorio.com/mod/) | MIT | 
+[jatz-distribution](https://mods.factorio.com/mod/) | GNU LGPL3 | 
+[monster-detector](https://mods.factorio.com/mod/) | MIT | 
+[NARMod](https://mods.factorio.com/mod/) | MIT | 
+[nomad-hive](https://mods.factorio.com/mod/) | MIT | 
+[planet-krios](https://mods.factorio.com/mod/) | MIT | 
+[RExtended2](https://mods.factorio.com/mod/) | MIT | 
+[super-item-pack](https://mods.factorio.com/mod/) | MIT | 
+[SupremeWarfare](https://mods.factorio.com/mod/) | MIT | 
+[Turret_Shields](https://mods.factorio.com/mod/) | MIT | 
+[vehicle-wagon-graphics](https://mods.factorio.com/mod/) | MIT | 
+[worldscape-combat](https://mods.factorio.com/mod/) | MIT | 
+[yi-slope-patch](https://mods.factorio.com/mod/) | MIT | 
+[0_16_graphics](https://mods.factorio.com/mod/) | MIT | 
+[Abacayba_Moon_of_Nauvis](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
+[AC-Aircraft_1_0](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[AC-Aircraft_1_2](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[AdeptusRiftbreakerAssets](https://mods.factorio.com/mod/) | MIT | 
+[administratorio](https://mods.factorio.com/mod/) | MIT | 
+[Animated_trains](https://mods.factorio.com/mod/) | MIT | 
+[Animated_trains_assets_part_1](https://mods.factorio.com/mod/) | MIT | 
+[Animated_trains_assets_part_2](https://mods.factorio.com/mod/) | MIT | 
+[Animated_trains_assets_part_3](https://mods.factorio.com/mod/) | MIT | 
+[anora-modkit-infrastructure](https://mods.factorio.com/mod/) | MIT | 
+[ArcanyxAssets](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[AspctTrainPatch](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[asteroid-mining-laser](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[Auog_Trains](https://mods.factorio.com/mod/) | MIT | 
+[baketorio](https://mods.factorio.com/mod/) | MIT | 
+[BetterBees](https://mods.factorio.com/mod/) | MIT | 
+[biology-overhaul](https://mods.factorio.com/mod/) | MIT | 
+[boxing-button](https://mods.factorio.com/mod/) | Public Domain | 
+[CompressedFuel](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[compute-science](https://mods.factorio.com/mod/) | CC0 | 
+[Constructron-2-Assets](https://mods.factorio.com/mod/) | MIT | 
+[cryogenic-turret](https://mods.factorio.com/mod/) | MIT | 
+[CrystalArcane](https://mods.factorio.com/mod/) | CC BY-NC-SA | 
+[CrystalFactory](https://mods.factorio.com/mod/) | CC BY-NC-SA | 
+[cyr-hbm-graphics](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[df_belt_graphics](https://mods.factorio.com/mod/) | MIT | 
+[digital-matter-network](https://mods.factorio.com/mod/) | MIT | 
+[divine-cat](https://mods.factorio.com/mod/) | MIT | 
+[djkolekson-additions](https://mods.factorio.com/mod/) | MIT | 
+[djkolekson-prism-tower](https://mods.factorio.com/mod/) | MIT | 
+[electric-vehicles-graphics](https://mods.factorio.com/mod/) | MIT | 
+[electromagnetic-machine-gun-turret](https://mods.factorio.com/mod/) | MIT | 
+[electromagnetic-siege-cannon](https://mods.factorio.com/mod/) | MIT | 
+[emberthal](https://mods.factorio.com/mod/) | MIT | 
+[emberthalgraphics1](https://mods.factorio.com/mod/) | MIT | 
+[emberthalgraphics2](https://mods.factorio.com/mod/) | MIT | 
+[emberthalgraphics3](https://mods.factorio.com/mod/) | MIT | 
+[emberthalgraphics4](https://mods.factorio.com/mod/) | MIT | 
+[expanded-nuclear-fission](https://mods.factorio.com/mod/) | CC0 | 
+[factorio2-thomas-the-tank-engine](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[Farming](https://mods.factorio.com/mod/) | MIT | 
+[final-destination](https://mods.factorio.com/mod/) | MIT | 
+[FirearmsPlus](https://mods.factorio.com/mod/) | Public Domain | 
+[fluid-bus](https://mods.factorio.com/mod/) | MIT | 
+[FluxWorks](https://mods.factorio.com/mod/) | MIT | 
+[FluxWorksAssets](https://mods.factorio.com/mod/) | MIT | 
+[FlyersEnemy-Reloaded](https://mods.factorio.com/mod/) | MIT | 
+[foam-cannon-library](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[freight-stations](https://mods.factorio.com/mod/) | MIT | 
+[giant-aliens](https://mods.factorio.com/mod/) | MIT | 
+[gleba-myco-power](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[hd-plasma-duct](https://mods.factorio.com/mod/) | MIT | 
+[heavy-cargo-rocket](https://mods.factorio.com/mod/) | MIT | 
+[HeavyWagon](https://mods.factorio.com/mod/) | MIT | 
+[high-definition-pipes](https://mods.factorio.com/mod/) | MIT | 
+[HuTaoSkin-2-1-Fork](https://mods.factorio.com/mod/) | MIT | 
+[interplanetary-train-logistics](https://mods.factorio.com/mod/) | MIT | 
+[ionic_distortion_fields](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[jumping-mines](https://mods.factorio.com/mod/) | MIT | 
+[JunkTrain2](https://mods.factorio.com/mod/) | MIT | 
+[KESS](https://mods.factorio.com/mod/) | MIT | 
+[Krastorio-graphics](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
+[lambent-nil](https://mods.factorio.com/mod/) | MIT | 
+[laser-megaboom](https://mods.factorio.com/mod/) | MIT | 
+[leave-ecliptic](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[lyx_kljk mods](https://mods.factorio.com/mod/) | ask first - link site | 
+[melee_weapons_updated](https://mods.factorio.com/mod/) | MIT | 
+[modular-trains-sa-graphics](https://mods.factorio.com/mod/) | Public Domain | 
+[not-alone](https://mods.factorio.com/mod/) | MIT | 
+[nuclear-steps-assets-1](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[OriginalBiters](https://mods.factorio.com/mod/) | MIT | 
+[pet-companion](https://mods.factorio.com/mod/) | MIT | 
+[placeable-shallow-water](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[Planet-PvP-Green](https://mods.factorio.com/mod/) | MIT | 
+[pneumatic-transport-pipes](https://mods.factorio.com/mod/) | MIT | 
+[pure-modules-realk](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[razi-more-asteroids](https://mods.factorio.com/mod/) | MIT | 
+[razi-protocol](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[razi-rocket-reusability](https://mods.factorio.com/mod/) | MIT | 
+[reality-engineering](https://mods.factorio.com/mod/) | MIT | 
+[research-towns](https://mods.factorio.com/mod/) | MIT | 
+[rocket-battery](https://mods.factorio.com/mod/) | Public Domain | 
+[simple-train-combinator](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[SquidTalo-Visuals](https://mods.factorio.com/mod/) | MIT | 
+[steam-power-planner](https://mods.factorio.com/mod/) | MIT | 
+[STP_Graphics](https://mods.factorio.com/mod/) | Public Domain | 
+[street-car](https://mods.factorio.com/mod/) | Public Domain | 
+[sushi-packer](https://mods.factorio.com/mod/) | MIT | 
+[tank-squads](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[TjSignBoardsShang](https://mods.factorio.com/mod/) | MIT | 
+[tower-defense](https://mods.factorio.com/mod/) | MIT | 
+[turbinesplusplusfixed](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
+[TurretPod](https://mods.factorio.com/mod/) | GNU GPLv3 | 
+[UltimateBelts_Logistics](https://mods.factorio.com/mod/) | MIT | 
+[ultimateCore-2](https://mods.factorio.com/mod/) | GNU LGPLv | 
+[ultimateCore-3](https://mods.factorio.com/mod/) | GNU LGPLv | 
+[ultimateCore-4](https://mods.factorio.com/mod/) | GNU LGPLv | 
+[ultimateCore-5](https://mods.factorio.com/mod/) | GNU LGPLv | 
+[ultimateCoreLib](https://mods.factorio.com/mod/) | GNU LGPLv | 
+[umrFixed](https://mods.factorio.com/mod/) | GNU LGPLv3 | 
+[upgrade-character](https://mods.factorio.com/mod/) | Public Domain | 
+[water-ford](https://mods.factorio.com/mod/) | MIT | 
+[well-well-well](https://mods.factorio.com/mod/) | MIT | 
+[Zane-TurretPack](https://mods.factorio.com/mod/) | CC BY-NC-SA | 
+[zero-modules](https://mods.factorio.com/mod/) | MIT | 
 
 # Personal tips
 
